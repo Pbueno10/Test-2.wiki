@@ -1,1 +1,1 @@
-This is a test of a footera
+This is a test of a footer.
